@@ -24,7 +24,7 @@ h1,h2,h3{margin:0;font-family:var(--f-display);font-weight:400;text-transform:up
 h2{font-size:clamp(2.6rem,7vw,6rem)}
 h3{font-size:1.5rem;line-height:1}
 p{margin:0}
-main{overflow-x:clip}
+main{display:flex;flex-direction:column;gap:15px;overflow-x:clip}
 .sprite{position:absolute;width:0;height:0;overflow:hidden}
 .ic{width:1.15em;height:1.15em;flex:none}
 .flip{transform:scaleX(-1)}
@@ -344,7 +344,7 @@ h2{padding-bottom:.06em}
 @media (min-width:861px){
   html{scroll-snap-type:y mandatory}
   .hero,.sec{scroll-snap-align:start;scroll-snap-stop:always}
-  .sec{min-height:calc(100vh - 72px);min-height:calc(100svh - 72px)}
+  .sec{min-height:calc(100vh - 87px);min-height:calc(100svh - 87px);scroll-margin-top:15px}
   .sec:not(.sec-cat){--section-space:clamp(20px,2.5vw,32px);min-height:0;padding:var(--section-space) 0}
   .sec:not(.sec-cat) h2{font-size:clamp(2rem,3.6vw,3rem)}
   .sec:not(.sec-cat) .sec-head{margin-bottom:clamp(12px,1.5vw,20px)}
@@ -361,17 +361,18 @@ h2{padding-bottom:.06em}
   .cut-b{width:70%}
   .cut-c{top:-12%;z-index:3}
   .sec-rep,.sec-why,.sec-cli,.sec-faq,.sec-loc{contain-intrinsic-size:auto calc(55svh - var(--section-space) - var(--section-space))}
-  .sec.sec-pres{--presentation-space:clamp(8px,calc((100svh - 72px - 85.34svh)/2),32px);min-height:calc(100svh - 72px);padding:var(--presentation-space) 0}
-  .sec-pres .wrap{display:flex;align-items:center;min-height:calc(100svh - 72px - var(--presentation-space) - var(--presentation-space))}
-  .sec-pres .pres-grid{width:100%;max-width:1100px;margin:0 auto;grid-template-columns:minmax(0,clamp(260px,min(32vw,48svh),360px)) minmax(0,1fr);gap:clamp(32px,4vw,56px)}
+  .sec.sec-pres{--presentation-space:clamp(8px,calc((100svh - 87px - 81.78svh)/2),32px);min-height:calc(100svh - 87px);padding:var(--presentation-space) 0}
+  .sec-pres .wrap{display:flex;align-items:center;min-height:calc(100svh - 87px - var(--presentation-space) - var(--presentation-space))}
+  .sec-pres .pres-grid{width:100%;max-width:1100px;margin:0 auto;grid-template-columns:minmax(0,clamp(260px,min(32vw,46svh),360px)) minmax(0,1fr);gap:clamp(32px,4vw,56px)}
   .sec-pres .pres-copy h2{font-size:clamp(2.5rem,4.6vw,3.8rem)}
   .sec-pres .pres-lead{margin-top:20px;font-size:1.15rem}
   .sec-pres .ticks{margin-top:26px}
   .sec-pres .ticks li{gap:12px;padding:14px 0}
+  .sec.sec-rep{--section-space:clamp(20px,2.05vw,28px)}
   .sec-rep .rep-bar{gap:10px;margin-bottom:12px}
   .sec-rep .flat{gap:8px;margin-bottom:12px}
   .sec-rep .flat a{padding:8px 12px}
-  .sec-rep .table-wrap{max-height:clamp(180px,25vh,200px);overflow:auto}
+  .sec-rep .table-wrap{max-height:clamp(195px,26.5vh,210px);overflow:auto}
   .sec-rep .rep-table{font-size:14px}
   .sec-rep .rep-table th,.sec-rep .rep-table td{padding:8px 12px}
   .sec-rep .options-info{margin-top:8px;padding:10px 14px}
