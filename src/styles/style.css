@@ -342,8 +342,8 @@ h2{padding-bottom:.06em}
 .nav a:not(.btn){padding-block:10px}
 .rep-table td a{display:inline-flex;align-items:center;min-height:44px;padding-inline:4px}
 @media (min-width:861px){
-  html{scroll-snap-type:y mandatory}
-  .hero,.sec{scroll-snap-align:start;scroll-snap-stop:always}
+  html{scroll-snap-type:y proximity}
+  .hero,.sec{scroll-snap-align:start}
   .sec{min-height:calc(100vh - 87px);min-height:calc(100svh - 87px);scroll-margin-top:15px}
   .sec:not(.sec-cat){--section-space:clamp(20px,2.5vw,32px);min-height:0;padding:var(--section-space) 0}
   .sec:not(.sec-cat) h2{font-size:clamp(2rem,3.6vw,3rem)}
