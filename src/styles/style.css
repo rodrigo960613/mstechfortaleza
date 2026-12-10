@@ -81,7 +81,7 @@ main{overflow-x:clip}
 
 /* ---------- faixa ---------- */
 .marquee{position:relative;z-index:3;overflow:hidden;background:var(--sol);color:var(--ink);border-block:3px solid var(--ink);padding:14px 0;margin:-10px 0 0;rotate:-1deg}
-.marquee-track{display:flex;width:max-content;animation:slide 44s linear infinite}
+.marquee-track{display:flex;width:max-content;animation:slide 30s linear infinite}
 .marquee-group{display:flex;align-items:center;flex:none}
 .marquee span{font:400 clamp(1.4rem,2.6vw,2.1rem)/1 var(--f-display);text-transform:uppercase;white-space:nowrap}
 .marquee i{width:12px;height:12px;background:var(--ink);margin:0 30px;flex:none;rotate:45deg}
@@ -312,7 +312,7 @@ details[open] .pm::after{transform:rotate(0)}
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important}
-  .marquee-track{animation:none}
+  .marquee-track{animation:slide 30s linear infinite!important}
 }
 .sec-rep,.sec-why,.sec-cli,.sec-faq,.sec-loc{content-visibility:auto;contain-intrinsic-size:auto 760px}
 
@@ -359,11 +359,13 @@ h2{padding-bottom:.06em}
   .facts{margin-top:clamp(16px,2.5vh,28px)}
   .hero-stack{right:max(0px,calc((100vw - 1280px)/2));top:50svh;width:min(52%,665px);height:clamp(260px,52vh,380px);transform:translateY(calc(-50% + 20px))}
   .cut-b{width:70%}
+  .cut-c{top:-12%;z-index:3}
   .sec-rep,.sec-why,.sec-cli,.sec-faq,.sec-loc{contain-intrinsic-size:auto calc(55svh - var(--section-space) - var(--section-space))}
-  .sec-pres .pres-grid{grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:clamp(24px,3vw,40px)}
-  .sec-pres .pres-lead{margin-top:14px;font-size:1rem}
-  .sec-pres .ticks{margin-top:18px}
-  .sec-pres .ticks li{gap:12px;padding:10px 0}
+  .sec-pres .pres-grid{grid-template-columns:minmax(0,clamp(260px,22vw,320px)) minmax(0,1fr);gap:clamp(24px,3vw,40px)}
+  .sec-pres .pres-copy h2{font-size:clamp(2.5rem,4.4vw,3.5rem)}
+  .sec-pres .pres-lead{margin-top:18px;font-size:1.08rem}
+  .sec-pres .ticks{margin-top:24px}
+  .sec-pres .ticks li{gap:12px;padding:12px 0}
   .sec-rep .rep-bar{gap:10px;margin-bottom:12px}
   .sec-rep .flat{gap:8px;margin-bottom:12px}
   .sec-rep .flat a{padding:8px 12px}
