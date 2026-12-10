@@ -5,6 +5,7 @@ import { useScrolledPast } from '../hooks/usePageEffects.js';
 import { cx } from '../lib/format.js';
 
 const LINKS = [
+  ['#inicio', 'Início'],
   ['#apresentacao', 'A loja'], ['#catalogo', 'Catálogo'], ['#assistencia', 'Assistência'],
   ['#clientes', 'Clientes'], ['#duvidas', 'Dúvidas'], ['#localizacao', 'Localização'],
 ];
