@@ -345,6 +345,11 @@ h2{padding-bottom:.06em}
   html{scroll-snap-type:y mandatory}
   .hero,.sec{scroll-snap-align:start;scroll-snap-stop:always}
   .sec{min-height:calc(100vh - 72px);min-height:calc(100svh - 72px)}
+  .sec:not(.sec-cat){--section-space:clamp(20px,2.5vw,32px);min-height:0;padding:var(--section-space) 0}
+  .sec:not(.sec-cat) h2{font-size:clamp(2rem,3.6vw,3rem)}
+  .sec:not(.sec-cat) .sec-head{margin-bottom:clamp(12px,1.5vw,20px)}
+  .sec:not(.sec-cat) .sec-head .sub{margin-top:12px}
+  .sec:not(.sec-cat) .sub{font-size:1rem}
   .hero{min-height:0;padding:calc(66px + clamp(12px,2vh,24px)) 0 clamp(16px,2vh,24px)}
   .hero-in{position:static;height:auto}
   .hw{font-size:clamp(6.5rem,25vh,17rem)}
@@ -353,12 +358,41 @@ h2{padding-bottom:.06em}
   .hero .cta-row{margin-top:clamp(12px,1.8vh,20px)}
   .facts{margin-top:clamp(16px,2.5vh,28px)}
   .hero-stack{right:max(0px,calc((100vw - 1280px)/2));top:50svh;width:min(52%,665px);height:clamp(260px,52vh,380px);transform:translateY(calc(-50% + 20px))}
-  .cut{max-height:100%}
-  .sec-rep,.sec-why,.sec-cli,.sec-faq,.sec-loc{contain-intrinsic-size:auto calc(100svh - 72px - var(--section-space) - var(--section-space))}
+  .cut-b{width:70%}
+  .sec-rep,.sec-why,.sec-cli,.sec-faq,.sec-loc{contain-intrinsic-size:auto calc(55svh - var(--section-space) - var(--section-space))}
+  .sec-pres .pres-grid{grid-template-columns:minmax(0,240px) minmax(0,1fr);gap:clamp(24px,3vw,40px)}
+  .sec-pres .pres-lead{margin-top:14px;font-size:1rem}
+  .sec-pres .ticks{margin-top:18px}
+  .sec-pres .ticks li{gap:12px;padding:10px 0}
+  .sec-rep .rep-bar{gap:10px;margin-bottom:12px}
+  .sec-rep .flat{gap:8px;margin-bottom:12px}
+  .sec-rep .flat a{padding:8px 12px}
+  .sec-rep .table-wrap{max-height:clamp(180px,25vh,200px);overflow:auto}
+  .sec-rep .rep-table{font-size:14px}
+  .sec-rep .rep-table th,.sec-rep .rep-table td{padding:8px 12px}
+  .sec-rep .options-info{margin-top:8px;padding:10px 14px}
+  .sec-rep .options-info h3{margin-bottom:8px;font-size:1.15rem}
+  .sec-rep .options-info dl{gap:8px}
+  .sec-rep .options-info dd{font-size:13px}
+  .sec-rep .options-info>p{margin-top:6px;font-size:12px}
+  .sec-why .why-grid{gap:clamp(20px,3vw,40px)}
+  .sec-why .why-grid article{padding-top:14px}
+  .sec-why .why-grid h3{margin-bottom:10px;font-size:clamp(1.6rem,2.4vw,2.2rem)}
+  .sec-cli .cli-card{flex-basis:min(64vw,250px)}
+  .sec-cli .cli-scroll{padding:10px 6px 18px}
+  .sec-cli .cli-card.cli-cta{gap:10px;padding:22px;aspect-ratio:3/4}
+  .sec-rev .rev-card{gap:32px;padding:clamp(24px,3vw,36px)}
+  .sec-rev .rev-card p{margin-top:12px}
+  .sec-faq .faq-grid{gap:clamp(24px,4vw,56px)}
+  .sec-faq .faq summary{padding:12px 0}
+  .sec-faq .faq details>div{padding-bottom:14px}
+  .sec-loc .loc-grid{gap:clamp(24px,4vw,56px)}
+  .sec-loc .map-card{aspect-ratio:16/10}
 }
 @media (min-width:861px) and (max-height:680px){
   .hero-stack{transform:translateY(calc(-50% + 30px))}
 }
 @media (min-width:861px) and (max-height:620px){
   .hero-stack{transform:translateY(calc(-50% + 44px))}
+  .cut-b{width:55%}
 }
