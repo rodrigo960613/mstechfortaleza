@@ -361,11 +361,13 @@ h2{padding-bottom:.06em}
   .cut-b{width:70%}
   .cut-c{top:-12%;z-index:3}
   .sec-rep,.sec-why,.sec-cli,.sec-faq,.sec-loc{contain-intrinsic-size:auto calc(55svh - var(--section-space) - var(--section-space))}
-  .sec-pres .pres-grid{grid-template-columns:minmax(0,clamp(260px,22vw,320px)) minmax(0,1fr);gap:clamp(24px,3vw,40px)}
-  .sec-pres .pres-copy h2{font-size:clamp(2.5rem,4.4vw,3.5rem)}
-  .sec-pres .pres-lead{margin-top:18px;font-size:1.08rem}
-  .sec-pres .ticks{margin-top:24px}
-  .sec-pres .ticks li{gap:12px;padding:12px 0}
+  .sec.sec-pres{--presentation-space:clamp(8px,calc((100svh - 72px - 85.34svh)/2),32px);min-height:calc(100svh - 72px);padding:var(--presentation-space) 0}
+  .sec-pres .wrap{display:flex;align-items:center;min-height:calc(100svh - 72px - var(--presentation-space) - var(--presentation-space))}
+  .sec-pres .pres-grid{width:100%;max-width:1100px;margin:0 auto;grid-template-columns:minmax(0,clamp(260px,min(32vw,48svh),360px)) minmax(0,1fr);gap:clamp(32px,4vw,56px)}
+  .sec-pres .pres-copy h2{font-size:clamp(2.5rem,4.6vw,3.8rem)}
+  .sec-pres .pres-lead{margin-top:20px;font-size:1.15rem}
+  .sec-pres .ticks{margin-top:26px}
+  .sec-pres .ticks li{gap:12px;padding:14px 0}
   .sec-rep .rep-bar{gap:10px;margin-bottom:12px}
   .sec-rep .flat{gap:8px;margin-bottom:12px}
   .sec-rep .flat a{padding:8px 12px}
@@ -397,4 +399,8 @@ h2{padding-bottom:.06em}
 @media (min-width:861px) and (max-height:620px){
   .hero-stack{transform:translateY(calc(-50% + 44px))}
   .cut-b{width:55%}
+  .sec-pres .pres-copy h2{max-width:none;font-size:clamp(2rem,3.8vw,2.8rem)}
+  .sec-pres .pres-lead{margin-top:12px;font-size:1rem}
+  .sec-pres .ticks{margin-top:14px}
+  .sec-pres .ticks li{padding:8px 0}
 }
