@@ -7,9 +7,9 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 import path from 'node:path';
 import { genColors } from './gen-colors.mjs';
 
-// >>> Preencha com o endereço real do site, ex.: 'https://www.mstech.com.br' (sem barra no final).
+// Endereço público usado nos metadados de compartilhamento (sem barra no final).
 // O build troca "https://SEU-DOMINIO" por ele em canonical, og:url, og:image, twitter:image e JSON-LD.
-export const SITE_URL = '';
+export const SITE_URL = 'https://mstechfortaleza.onrender.com';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const p = (...a) => path.join(root, ...a);
