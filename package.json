@@ -1,0 +1,20 @@
+{
+  "name": "ms-tech-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Landing page da MS TECH em React (pré-renderizada, sem framework extra).",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/serve.mjs dist"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.0"
+  },
+  "engines": { "node": ">=20" }
+}
