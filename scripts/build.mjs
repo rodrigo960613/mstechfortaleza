@@ -32,7 +32,7 @@ export async function build({ dev = false } = {}) {
     entryPoints: { main: 'src/main.jsx', boot: 'src/boot.js' },
     outdir: 'dist/static', entryNames: dev ? '[name]' : '[name]-[hash]',
     format: 'iife', target: ['es2020', 'chrome90', 'safari15', 'firefox90'],
-    minify: !dev, sourcemap: dev, metafile: true,
+    minify: !dev, sourcemap: dev, metafile: true, external: ['/assets/fonts/*'],
   });
 
   // 2) Servidor (só roda aqui, no build, para gerar o HTML)

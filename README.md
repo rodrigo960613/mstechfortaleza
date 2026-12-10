@@ -90,7 +90,7 @@ Se um dia adicionar Google Analytics, Meta Pixel ou outro script externo, libere
 
 ## 5. Velocidade
 
-- **React:** HTML pré-renderizado (aparece antes do JavaScript carregar), JS com ~72 KB e CSS com ~7 KB após gzip, arquivos com hash no nome e cache de 1 ano.
+- **React:** HTML pré-renderizado (aparece antes do JavaScript carregar), HTML com ~9 KB, JS com ~80 KB e CSS com ~7 KB após gzip, arquivos com hash no nome e cache de 1 ano.
 - Imagens em WebP com `width`/`height` (sem pulo de layout), `loading="lazy"` e `decoding="async"`.
 - Vídeo da apresentação só baixa ao clicar em assistir (`preload="none"`); os vídeos do topo pausam quando saem da tela.
 - `content-visibility: auto` nas seções abaixo da dobra e parallax com `requestAnimationFrame`.
@@ -99,7 +99,7 @@ Se um dia adicionar Google Analytics, Meta Pixel ou outro script externo, libere
 
 ## 6. Fontes
 
-A fonte Archivo vem do Google Fonts (liberada na CSP). Para zerar essa dependência externa, baixe a Archivo variável em https://fonts.google.com/specimen/Archivo, salve em `assets/fonts/` e troque o `<link>` por `@font-face` no CSS (depois remova `fonts.googleapis.com` e `fonts.gstatic.com` da CSP).
+Anton (peso 400) e Hanken Grotesk (pesos 400–800) são servidas em WOFF2 locais, com `font-display: swap` e preload no HTML. As licenças OFL estão em `public/assets/fonts/`; não há requisição ao Google Fonts.
 
 ## 7. Observações
 
@@ -131,6 +131,6 @@ Atualização: fotos dos AirPods adicionadas; todas as variantes do catálogo t�
 
 ## Design "cartaz de loja" (HTML e React)
 
-As duas versões (`html/` e `react/`) usam o mesmo design: preto de vitrine + amarelo-sol, tipografia condensada em caixa alta (Anton + Hanken Grotesk, via Google Fonts), bordas firmes e sombras duras, e aparelhos "furando" as molduras. No catálogo, a seção inteira assume a cor do aparelho escolhido (variáveis CSS `--field` e `--field-deep`, definidas via CSSOM, compatível com a CSP). O CSS é o mesmo arquivo nas duas versões (`html/css/style.css` e `react/src/styles/style.css`).
+As versões do site usam o mesmo design: preto de vitrine + amarelo-sol, tipografia condensada em caixa alta (Anton + Hanken Grotesk, fontes WOFF2 locais), bordas firmes e sombras duras, e aparelhos "furando" as molduras. No catálogo, a seção inteira assume a cor do aparelho escolhido (variáveis CSS `--field` e `--field-deep`, definidas via CSSOM, compatível com a CSP).
 
 Só são usadas tecnologias web puras: HTML, CSS, JavaScript e React.
